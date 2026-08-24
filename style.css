@@ -1,0 +1,30 @@
+body{
+    background-color: papayawhip;
+
+}
+td{
+    width: 50px;
+    height: 50px;
+    text-align: center;
+}
+tr:nth-child(odd) td:nth-child(odd),
+tr:nth-child(even) td:nth-child(even){
+    background-color: burlywood;
+}
+tr:nth-child(odd) td:nth-child(even),
+tr:nth-child(even) td:nth-child(odd){
+    background-color: rgb(87, 59, 23);
+}
+table{
+    border: 8px rgb(32, 32, 32) solid;
+    border-collapse: collapse;
+    margin-top: -45px;
+    box-shadow: 0px 12px 20px gray ;
+}
+.main{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    font-size: 40px;
+    color: rgb(117, 79, 32);
+    /* margin-top: 5px; */
+}
